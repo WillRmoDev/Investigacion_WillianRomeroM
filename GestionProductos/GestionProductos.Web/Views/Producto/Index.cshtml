@@ -1,0 +1,47 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Productos</h2>
+<div>
+    <input id="nombre" placeholder="Nombre" />
+    <input id="precio" placeholder="Precio" type="number" />
+    <input id="stock" placeholder="Stock" type="number" />
+    <button onclick="agregarProducto()">Agregar</button>
+</div>
+<br />
+<table border="1" id="tablaProductos"></table>
+
+<script>
+function cargarProductos() {
+  fetch("/Producto/Listar")
+    .then(r => r.json())
+    .then(data => {
+      let html = "<tr><th>ID</th><th>Nombre</th><th>Precio</th><th>Stock</th></tr>";
+      data.forEach(p => {
+        html += `<tr><td>${p.Id}</td><td>${p.Nombre}</td><td>${p.Precio}</td><td>${p.Stock}</td></tr>`;
+      });
+      document.getElementById("tablaProductos").innerHTML = html;
+    });
+}
+
+function agregarProducto() {
+  let producto = {
+    Nombre: document.getElementById("nombre").value,
+    Precio: parseFloat(document.getElementById("precio").value),
+    Stock: parseInt(document.getElementById("stock").value)
+  };
+
+  fetch("/Producto/Insertar", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(producto)
+  })
+  .then(() => cargarProductos());
+}
+
+cargarProductos();
+</script>
+
+

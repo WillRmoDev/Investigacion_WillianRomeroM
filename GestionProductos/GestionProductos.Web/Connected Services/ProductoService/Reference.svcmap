@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="fe94efcf-64f3-418a-804f-4e63c56c026c" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:55308/ProductoService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ProductoService.xsd" MetadataType="Schema" ID="169ba2c8-7a33-4cfa-8817-42088fcc890c" SourceId="1" SourceUrl="http://localhost:55308/ProductoService.svc?xsd=xsd0" />
+    <MetadataFile FileName="ProductoService1.xsd" MetadataType="Schema" ID="59944a84-8a86-4873-a1a5-8b7a59629b2a" SourceId="1" SourceUrl="http://localhost:55308/ProductoService.svc?xsd=xsd2" />
+    <MetadataFile FileName="ProductoService.wsdl" MetadataType="Wsdl" ID="21fc39c6-4ea1-4d2a-a51a-652a4acc6c6d" SourceId="1" SourceUrl="http://localhost:55308/ProductoService.svc?wsdl" />
+    <MetadataFile FileName="ProductoService.disco" MetadataType="Disco" ID="6a73b4fd-0748-4da2-98fe-44295847ff2c" SourceId="1" SourceUrl="http://localhost:55308/ProductoService.svc?disco" />
+    <MetadataFile FileName="ProductoService2.xsd" MetadataType="Schema" ID="6fd476b7-04b3-41f1-8fdf-652ba7b277e5" SourceId="1" SourceUrl="http://localhost:55308/ProductoService.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
