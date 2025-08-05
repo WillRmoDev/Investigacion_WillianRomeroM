@@ -1,6 +1,6 @@
 # Investigacion_WillianRomeroM
 
-## Error por vesrion 
+## Error por version 
 Se paso de la4.7 a 4.8, para solucionar tema de compativilidad
 ![alt text](image.png)
 
